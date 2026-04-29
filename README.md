@@ -1,4 +1,4 @@
-# Production Observability System
+# Production Observability System (Metrics, Logs, Tracing)
 
 A lightweight observability service that demonstrates structured logging, request tracing, service health checks, latency metrics, and incident-focused monitoring patterns for distributed systems.
 
